@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "releaseTitle": "ריטייק (Retake) v1.0.1",
+  "releaseNotes": "תיקון משפט בודד בהקלטת אודיו או וידאו, בלי להקליט הכול מחדש. התמלול מתבצע על המכשיר בעזרת מודל מקומי; אם אין מודל או שהתמלול נכשל, אפשר לבחור קטע ידנית על צורת הגל ולהמשיך בעריכה. הורדת מודל ובדיקת עדכונים דורשות חיבור. הקובץ המקורי נשאר ללא שינוי.",
+  "apkUrl": "https://github.com/ariel6162/retake-downloads/releases/download/v1.0.1/1-retake-v1.0.1.apk",
+  "apkFileName": "1-retake-v1.0.1.apk",
+  "sha256": "e9819396ebf6e9cee5554e1db85b875d7ad79b745a1734dd2966f98ee4c0d9eb",
+  "minAndroidSdk": 26,
+  "publishedAt": "2026-12-12T21:00:03Z"
+}
